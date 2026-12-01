@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:14:09.369652+00:00",
+  "updated_at": "2026-12-01T16:50:18.225422+00:00",
   "offer_count": 16,
   "coupon_count": 0,
   "deals": [
@@ -649,7 +649,7 @@
         "lookup_value": "cps",
         "validation_terms": 30,
         "payment_terms": 30,
-        "datetime_updated": "2026-11-25 18:20:08",
+        "datetime_updated": "2026-12-01 18:00:14",
         "datetime_created": "2026-06-10 18:27:28",
         "marketplace_store_offer": false,
         "categories": "Travel",
@@ -662,10 +662,10 @@
             "Attractions Pass (AP)": "5%"
           },
           {
-            "Tour & Sightseeing (OT)": "8%"
+            "Tour & Sightseeing (OT)": "6%"
           },
           {
-            "Activities & Experiences (AE)": "8%"
+            "Activities & Experiences (AE)": "6%"
           },
           {
             "Transport & Wifi (LT)": "5%"
@@ -674,7 +674,7 @@
             "Car Rentals (CR)": "5%"
           },
           {
-            "Hotel (HO)": "5%"
+            "Hotel (HO)": "6%"
           },
           {
             "Insurance (IR)": "5%"
@@ -708,12 +708,6 @@
           },
           {
             "India-Origin [All Vertical, except Klook eSim & EA/SA]": "20%"
-          },
-          {
-            "Klook eSim (within the list)": "20%"
-          },
-          {
-            "India, UAE, Isreal [All Vertical, except Klook eSim & EA/SA]": "20%"
           }
         ],
         "special_commissions": [],
