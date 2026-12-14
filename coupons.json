@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:58:48.566739+00:00",
+  "updated_at": "2026-12-14T15:01:51.278422+00:00",
   "offer_count": 16,
   "coupon_count": 0,
   "deals": [
@@ -26,7 +26,7 @@
         "lookup_value": "cpa_both",
         "validation_terms": 63,
         "payment_terms": 23,
-        "datetime_updated": "2026-05-15 14:56:22",
+        "datetime_updated": "2026-12-14 16:40:56",
         "datetime_created": "2022-08-15 17:30:00",
         "marketplace_store_offer": false,
         "categories": "Marketplace",
@@ -425,7 +425,7 @@
         "lookup_value": "cpa_both",
         "validation_terms": 63,
         "payment_terms": 23,
-        "datetime_updated": "2026-05-21 17:59:24",
+        "datetime_updated": "2026-12-14 16:37:32",
         "datetime_created": "2025-04-22 10:23:00",
         "marketplace_store_offer": false,
         "categories": "Marketplace",
