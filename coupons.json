@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:58:29.460976+00:00",
+  "updated_at": "2026-12-17T06:45:45.017745+00:00",
   "offer_count": 16,
   "coupon_count": 0,
   "deals": [
@@ -557,7 +557,7 @@
         "lookup_value": "cps",
         "validation_terms": 90,
         "payment_terms": 45,
-        "datetime_updated": "2026-12-15 17:40:06",
+        "datetime_updated": "2026-12-17 11:00:13",
         "datetime_created": "2025-12-15 11:12:09",
         "marketplace_store_offer": false,
         "categories": "Marketplace",
