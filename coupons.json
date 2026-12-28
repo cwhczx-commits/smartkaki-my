@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:44:09.407761+00:00",
+  "updated_at": "2026-12-28T07:34:52.524549+00:00",
   "offer_count": 16,
   "coupon_count": 0,
   "deals": [
@@ -278,7 +278,7 @@
         "lookup_value": "cps",
         "validation_terms": 21,
         "payment_terms": 120,
-        "datetime_updated": "2026-10-26 12:47:37",
+        "datetime_updated": "2026-12-28 11:43:00",
         "datetime_created": "2025-01-09 11:31:08",
         "marketplace_store_offer": false,
         "categories": "Electronics",
