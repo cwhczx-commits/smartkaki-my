@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:32:49.289087+00:00",
+  "updated_at": "2027-01-01T07:45:55.336245+00:00",
   "offer_count": 16,
   "coupon_count": 0,
   "deals": [
@@ -471,7 +471,7 @@
         "lookup_value": "cps",
         "validation_terms": 15,
         "payment_terms": 15,
-        "datetime_updated": "2026-07-10 16:44:35",
+        "datetime_updated": "2027-01-01 00:03:38",
         "datetime_created": "2025-05-21 10:45:35",
         "marketplace_store_offer": false,
         "categories": "Marketplace",
@@ -514,7 +514,7 @@
         "lookup_value": "cps",
         "validation_terms": 45,
         "payment_terms": 48,
-        "datetime_updated": "2026-07-10 16:44:07",
+        "datetime_updated": "2027-01-01 00:03:24",
         "datetime_created": "2025-10-30 17:14:57",
         "marketplace_store_offer": false,
         "categories": "Marketplace",
@@ -630,7 +630,7 @@
       "source": "offer",
       "id": 5164,
       "name": "Klook Travel - CPS",
-      "commission": "Up to 5%",
+      "commission": "Up to 20%",
       "country": "International",
       "category": "Travel",
       "image": "https://img.involve.asia/ia_logo/803_unjtmslX.png",
@@ -649,7 +649,7 @@
         "lookup_value": "cps",
         "validation_terms": 30,
         "payment_terms": 30,
-        "datetime_updated": "2026-12-11 11:00:14",
+        "datetime_updated": "2027-01-01 00:00:39",
         "datetime_created": "2026-06-10 18:27:28",
         "marketplace_store_offer": false,
         "categories": "Travel",
@@ -662,10 +662,10 @@
             "Attractions Pass (AP)": "5%"
           },
           {
-            "Tour & Sightseeing (OT)": "5%"
+            "Tour & Sightseeing (OT)": "6%"
           },
           {
-            "Activities & Experiences (AE)": "5%"
+            "Activities & Experiences (AE)": "6%"
           },
           {
             "Transport & Wifi (LT)": "5%"
@@ -674,10 +674,10 @@
             "Car Rentals (CR)": "5%"
           },
           {
-            "Insurance (IR)": "5%"
+            "Hotel (HO)": "6%"
           },
           {
-            "Hotel (HO)": "5%"
+            "Insurance (IR)": "5%"
           },
           {
             "Attraction passes (AS)": "5%"
@@ -698,7 +698,16 @@
             "Food & Dining (FB) - HK/MO users for domestic food coupons": "5%"
           },
           {
-            "Klook eSim": "5%"
+            "Klook eSim": "20%"
+          },
+          {
+            "Universal Studios Japan Super Value Combo [AID 192375]": "6%"
+          },
+          {
+            "Global Trains (KR, JP, CN, EU) [AID 17136, 81022, 168765, 201665]": "3.5%"
+          },
+          {
+            "India-Origin [All Vertical, except Klook eSim & EA/SA]": "20%"
           }
         ],
         "special_commissions": [],
